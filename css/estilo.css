@@ -4,7 +4,7 @@
 }
 
 body {
-    font-family: Helvetica, "Trebuchet MS" sans-serif;
+    font-family: Helvetica, "Trebuchet MS", sans-serif;
     background: #fff url(../imagens/bg.png);
     margin: 15px;
 }
@@ -12,15 +12,13 @@ body {
 #container {
     background: #ede9cc url(../imagens/bg-container.png) top center repeat-y;
     margin: 0 auto;
-    min-width: 740px;
     max-width: 1180px;
 }
 
 #topo {
     position: relative;
     background: #dbcd87;
-    height: 15.4;
-    min-height: 250px;
+    height: 250px;
 }
 
 #area-logo {
@@ -163,7 +161,7 @@ p {
 #beneficios li {
     padding: 8px;
     border-bottom: 1px solid #f3efcb;
-    height: 6em;
+    overflow: hidden;
 }
 
 #beneficios li a img {
@@ -186,4 +184,64 @@ p {
 #beneficios li:hover {
     background: #f6f3d6;
     cursor: pointer;
+}
+
+.conteudo p {
+    line-height: 1.5;
+}
+
+/* TELAS PEQUENAS */
+@media (max-width: 860px) {
+    body {
+        margin: 0;
+    }
+
+    #container {
+        background-image: none;
+    }
+
+    #topo {
+        height: auto;
+        padding-top: 170px;
+    }
+
+    #area-logo {
+        height: 170px;
+        background-size: cover;
+    }
+
+    #area-menu {
+        position: static;
+        width: auto;
+        height: auto;
+        background: none;
+    }
+
+    #conteudo-menu {
+        margin: 0;
+        padding: 12px 16px;
+    }
+
+    #menu {
+        margin-top: 8px;
+        overflow: hidden;
+    }
+
+    ul#navegacao {
+        float: none;
+    }
+
+    ul#navegacao li {
+        display: inline-block;
+    }
+
+    .depoimento {
+        display: none;
+    }
+
+    #area-principal,
+    #area-lateral {
+        float: none;
+        width: 100%;
+    }
 }
